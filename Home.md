@@ -28,7 +28,7 @@ The `Filesystem.mounts` singleton method returns an array of `Filesystem::Mount`
 
 ### Filesystem.mount_point(path)
 
-The `Filesystem.mount_point` method takes a path and returns the corresponding mount point for that path. For example, if you have "/home" mounted and you pass `Filesystem.mount_point('/home/dberger'), it will return "/home".
+The `Filesystem.mount_point` method takes a path and returns the corresponding mount point for that path. For example, if you have "/home" mounted and you pass `Filesystem.mount_point('/home/dberger')`, it will return "/home".
 
 # Example
 ```
