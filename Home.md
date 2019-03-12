@@ -12,7 +12,7 @@ Filesystem.mounts
 Filesystem.mount_point
 ```
 
-The Filesystem.stat method will return a Filesystem::Stat object that also includes two custom methods:
+The Filesystem.stat method will return a Filesystem::Stat object with various properties that also includes two custom methods:
 ```
 Filesystem::Stat#case_insensitive_filesystem?
 Filesystem::Stat#case_sensitive_filesystem?
