@@ -40,7 +40,7 @@ The `Filesystem.mount_point` singleton method takes a path and returns the corre
 
 ### Filesystem.umount(target)
 
-The `Filesystem.umount singleton method detaches the specified file system(s) from the file hierarchy.
+The `Filesystem.umount singleton method detaches the specified file system from the file hierarchy.
 
 # Example
 ```
