@@ -38,7 +38,7 @@ The `Filesystem.mounts` singleton method returns an array of `Filesystem::Mount`
 
 The `Filesystem.mount_point` singleton method takes a path and returns the corresponding mount point for that path. For example, if you have "/home" mounted and you pass `Filesystem.mount_point('/home/dberger')`, it will return "/home".
 
-### Filesystem.umount
+### Filesystem.umount(target)
 
 The `Filesystem.umount singleton method detaches the specified file system(s) from the file hierarchy.
 
