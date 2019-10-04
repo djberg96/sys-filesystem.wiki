@@ -24,7 +24,7 @@ Filesystem::Stat#case_sensitive_filesystem?
 
 The `Filesystem.stat` singleton method takes a path and returns a `Filesystem::Stat` object which includes information on that path. You will typically want to pass a mount point, but any path on the given mount will work.
 
-### Filesystem.mount
+### Filesystem.mount(source, target, fstype = 'ext2', flags = 0)
 
 The `Filesystem.mount` singleton method attaches the filesystem specified by the source (which is often a pathname referring to a device, but can also be the path name of a directory or file, or a dummy string) to the location (a directory or file) specified by the path name in target.
 
