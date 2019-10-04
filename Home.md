@@ -4,12 +4,14 @@ The sys-filesystem gem provides information about your filesystem.
 
 This is a cross-platform library that should work on any Unixy flavors, as well as MS Windows.
 
-It includes three main methods:
+It includes five main methods:
 
 ```
 Filesystem.stat
+Filesystem.mount
 Filesystem.mounts
 Filesystem.mount_point
+Filesystem.umount
 ```
 
 The Filesystem.stat method will return a Filesystem::Stat object with various properties that also includes two custom methods:
@@ -22,13 +24,23 @@ Filesystem::Stat#case_sensitive_filesystem?
 
 The `Filesystem.stat` singleton method takes a path and returns a `Filesystem::Stat` object which includes information on that path. You will typically want to pass a mount point, but any path on the given mount will work.
 
+### Filesystem.mount
+
+The `Filesystem.mount` singleton method attaches the filesystem specified by the source (which is often a pathname referring to a device, but can also be the path name of a directory or file, or a dummy string) to the location (a directory or file) specified by the path name in target.
+
+On unixy platforms it also accepts a filesystem type ('ext2' by default) and flags (none by default).
+
 ### Filesystem.mounts
 
 The `Filesystem.mounts` singleton method returns an array of `Filesystem::Mount` objects which include information about each mount point, such as type, options, etc.
 
 ### Filesystem.mount_point(path)
 
-The `Filesystem.mount_point` method takes a path and returns the corresponding mount point for that path. For example, if you have "/home" mounted and you pass `Filesystem.mount_point('/home/dberger')`, it will return "/home".
+The `Filesystem.mount_point` singleton method takes a path and returns the corresponding mount point for that path. For example, if you have "/home" mounted and you pass `Filesystem.mount_point('/home/dberger')`, it will return "/home".
+
+### Filesystem.umount
+
+The `Filesystem.umount singleton method detaches the specified file system(s) from the file hierarchy.
 
 # Example
 ```
