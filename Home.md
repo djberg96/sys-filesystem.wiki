@@ -43,7 +43,7 @@ The `Filesystem.mount_point` singleton method takes a path and returns the corre
 The `Filesystem.umount` singleton method detaches the specified file system from the file hierarchy.
 
 # Example
-```
+```ruby
 require 'sys/filesystem'
 include Sys
    
