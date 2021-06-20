@@ -78,3 +78,7 @@ puts Filesystem.mount_point('/home/djberge/some_file.txt') => '/home'
 # Implementation Details
 
 For both Windows and Unixy operating systems, various C functions are wrapped via FFI to provide you with the appropriate information.
+
+## Future Plans
+
+I am most likely going to remove Solaris support in the next major release since it's basically dead at this point.
