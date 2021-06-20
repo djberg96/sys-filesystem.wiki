@@ -6,7 +6,7 @@ This is a cross-platform library that should work on any Unixy flavors, as well 
 
 It includes five main methods:
 
-```
+```ruby
 Filesystem.stat
 Filesystem.mount
 Filesystem.mounts
@@ -15,7 +15,7 @@ Filesystem.umount
 ```
 
 The Filesystem.stat method will return a Filesystem::Stat object with various properties that also includes two custom methods:
-```
+```ruby
 Filesystem::Stat#case_insensitive_filesystem?
 Filesystem::Stat#case_sensitive_filesystem?
 ```
