@@ -82,3 +82,5 @@ For both Windows and Unixy operating systems, various C functions are wrapped vi
 ## Future Plans
 
 I am most likely going to remove Solaris support in the next major release since it's basically dead at this point.
+
+Update: Solaris support was dropped in the 1.5.0 release. If you happening to still be using Solaris, you should still be able to use the 1.4.x release. 
